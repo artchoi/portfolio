@@ -21,8 +21,8 @@ if (contactForm && responseDiv) {
     responseDiv.style.color = "#2563eb";
     responseDiv.innerHTML = "AI &#50640;&#51060;&#51204;&#53944;&#44032; &#51656;&#47928;&#51012; &#48516;&#49437; &#51473;&#51077;&#45768;&#45796;... &#51104;&#49884;&#47564; &#44592;&#45796;&#47140;&#51452;&#49464;&#50836;.";
 
-    const makeWebhookUrl = "https://hook.us1.make.com/97aww3sqaw96h7bw5ksayiv463g18m66@hook.us2.make.com";
-
+    // 괄호 안의 주소를 아래와 같이 정확하게 변경해 주세요!
+    const makeWebhookUrl = "https://hook.us2.make.com/97aww3sqaw96h7bw5ksayiv463g18m66";
     try {
       const response = await fetch(makeWebhookUrl, {
         method: "POST",
